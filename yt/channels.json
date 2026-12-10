@@ -135,9 +135,14 @@
       "id": "H-W7XKOUxes",
       "channel": "보험탈출구",
       "d": "2026-12-10"
+    },
+    {
+      "id": "38ufV2TnxjA",
+      "channel": "보험팩폭",
+      "d": "2026-12-11"
     }
   ],
-  "last_channel": "보험탈출구",
+  "last_channel": "보험팩폭",
   "skipped": [
     {
       "d": "2026-11-21",
