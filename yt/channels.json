@@ -150,9 +150,14 @@
       "id": "O18NRvcDYEk",
       "channel": "보험팩폭",
       "d": "2026-12-17"
+    },
+    {
+      "id": "CF6p5tPJTE0",
+      "channel": "보험탈출구",
+      "d": "2026-12-18"
     }
   ],
-  "last_channel": "보험팩폭",
+  "last_channel": "보험탈출구",
   "skipped": [
     {
       "d": "2026-11-21",
