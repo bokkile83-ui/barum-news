@@ -165,9 +165,14 @@
       "id": "wbgvGi6fikM",
       "channel": "보험탈출구",
       "d": "2026-12-20"
+    },
+    {
+      "id": "5Xo5UmTSdFk",
+      "channel": "보험팩폭",
+      "d": "2026-12-21"
     }
   ],
-  "last_channel": "보험탈출구",
+  "last_channel": "보험팩폭",
   "skipped": [
     {
       "d": "2026-11-21",
