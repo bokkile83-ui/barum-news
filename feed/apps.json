@@ -1,6 +1,82 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "items": [
+    {
+      "d": "2026-12-24",
+      "app": [
+        "life",
+        "tools",
+        "jaryo",
+        "helper"
+      ],
+      "t": "연금저축·IRP 합쳐 900만 원 한도",
+      "s": "세액공제 한도는 둘을 합쳐 900만 원, 연금저축만은 600만 원.",
+      "src": "국세청 — 연금계좌 세액공제",
+      "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7875",
+      "f": "fin/2026-12-24-study.md"
+    },
+    {
+      "d": "2026-12-24",
+      "app": [
+        "life",
+        "tools",
+        "helper"
+      ],
+      "t": "연금계좌 공제율 15%·12%",
+      "s": "총급여 5,500만 원 이하 15%, 넘으면 12%(지방세 빼고).",
+      "src": "국세청 — 연금계좌 세액공제",
+      "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7875",
+      "f": "fin/2026-12-24-study.md"
+    },
+    {
+      "d": "2026-12-24",
+      "app": [
+        "life",
+        "jaryo",
+        "helper"
+      ],
+      "t": "올해 연금 공제는 12월 31일까지",
+      "s": "그해 낸 돈만 세어 올해 몫은 12월 31일까지 넣어야 한다.",
+      "src": "국세청 — 연금계좌 세액공제",
+      "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7875",
+      "f": "fin/2026-12-24-study.md"
+    },
+    {
+      "d": "2026-12-24",
+      "app": [
+        "jaryo",
+        "helper"
+      ],
+      "t": "미국 근원 PCE 3.4%, 3년 만에 최고",
+      "s": "11월 근원 PCE 3.4%(2023년 11월 이후 최고), PCE 3.8%(12/24 방송 기준).",
+      "src": "한국경제TV 「당잠사」 12/24 방송",
+      "url": "https://www.youtube.com/watch?v=ZRRAT77qUv0",
+      "f": "fin/2026-12-24.md"
+    },
+    {
+      "d": "2026-12-24",
+      "app": [
+        "tools",
+        "life"
+      ],
+      "t": "원·달러 1,338.60원(12/24 방송)",
+      "s": "12/24 당잠사 마감 화면 기준 원·달러 1,338.60원(+0.12%), 달러인덱스 106.33.",
+      "src": "한국경제TV 「당잠사」 12/24 방송",
+      "url": "https://www.youtube.com/watch?v=ZRRAT77qUv0",
+      "f": "fin/2026-12-24.md"
+    },
+    {
+      "d": "2026-12-24",
+      "app": [
+        "tools",
+        "helper"
+      ],
+      "t": "미 국채 10년물 5.02%(12/24 방송)",
+      "s": "12/24 마감 화면 기준 2년물 4.86%, 10년물 5.02%, 30년물 5.42%.",
+      "src": "한국경제TV 「당잠사」 12/24 방송",
+      "url": "https://www.youtube.com/watch?v=ZRRAT77qUv0",
+      "f": "fin/2026-12-24.md"
+    },
     {
       "d": "2026-12-23",
       "app": [
@@ -306,81 +382,6 @@
       "src": "한국경제TV 「당잠사」 12/17 방송",
       "url": "https://www.youtube.com/watch?v=lsJ33k9BnPI",
       "f": "fin/2026-12-17.md"
-    },
-    {
-      "d": "2026-12-17",
-      "app": [
-        "life",
-        "tools",
-        "helper"
-      ],
-      "t": "연금저축 600·IRP 합쳐 900만원",
-      "s": "세액공제 한도: 연금저축 600만원, IRP 합쳐 900만원. 다 채우면 최대 148만5천원.",
-      "src": "국세청",
-      "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7875",
-      "f": "fin/2026-12-17-study.md"
-    },
-    {
-      "d": "2026-12-17",
-      "app": [
-        "life",
-        "tools",
-        "helper"
-      ],
-      "t": "연금계좌 공제율 16.5%·13.2%",
-      "s": "총급여 5,500만원 이하 16.5%, 넘으면 13.2%를 세금에서 빼준다.",
-      "src": "국세청",
-      "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7875",
-      "f": "fin/2026-12-17-study.md"
-    },
-    {
-      "d": "2026-12-17",
-      "app": [
-        "life",
-        "jaryo",
-        "helper"
-      ],
-      "t": "55세 전 해지하면 16.5% 과세",
-      "s": "연금저축·IRP를 55세 전에 깨면(중도해지) 16.5% 세금이 붙는다. 오래 묶이는 돈.",
-      "src": "금융감독원",
-      "url": "https://fss.or.kr/fss/main/contents.do?menuNo=200974",
-      "f": "fin/2026-12-17-study.md"
-    },
-    {
-      "d": "2026-12-16",
-      "app": [
-        "tools",
-        "life"
-      ],
-      "t": "원·달러 1,340원·하루 22원↑",
-      "s": "12/16 방송 기준 원·달러 1,340.00원(3주 만에 최고), 원·엔 100엔당 829.09원.",
-      "src": "한국경제TV 「당잠사」 12/16 방송",
-      "url": "https://www.youtube.com/watch?v=315gJks9H6E",
-      "f": "fin/2026-12-16.md"
-    },
-    {
-      "d": "2026-12-16",
-      "app": [
-        "jaryo",
-        "helper"
-      ],
-      "t": "우리은행 신용대출 한도 1천만원",
-      "s": "12월 말까지 신규 개인 신용대출 1억→1,000만원, 마이너스통장 5,000만→1,000만원.",
-      "src": "한경 코리아마켓 「모닝루틴」 12/15 방송",
-      "url": "https://www.youtube.com/watch?v=Xk1ovnLiCIo",
-      "f": "fin/2026-12-16.md"
-    },
-    {
-      "d": "2026-12-16",
-      "app": [
-        "jaryo",
-        "helper"
-      ],
-      "t": "연말까지 중도상환수수료 면제",
-      "s": "우리은행, 연말까지 가계대출 중도상환수수료 면제. 은행마다 다르니 거래 은행 확인.",
-      "src": "한경 코리아마켓 「모닝루틴」 12/15 방송",
-      "url": "https://www.youtube.com/watch?v=Xk1ovnLiCIo",
-      "f": "fin/2026-12-16.md"
     }
   ]
 }
