@@ -23,12 +23,19 @@ h1 b{color:#1B64DA}
 .one div{display:flex;gap:12px;align-items:center;font-size:19px;font-weight:700;margin-top:8px}
 .one span{flex:none;font-size:14px;font-weight:800;padding:4px 10px;border-radius:999px;background:#223A63;color:#A9C8FF}.one span.fc{background:#4A3A10;color:#FFD66B}
 .one div b{color:#6FA4FF;font-weight:800}
+.s3{margin-top:18px;display:flex;flex-direction:column;gap:14px}
+.st{background:#fff;border:1px solid #E5E8EB;border-radius:26px;display:flex;align-items:center;gap:24px;padding:14px 26px 14px 14px}
+.st img{flex:none;width:190px;height:190px;object-fit:contain;background:#F2F6FD;border-radius:20px}
+.st .no{font-size:17px;font-weight:900;color:#1B64DA;letter-spacing:1px}.st h3{font-size:34px;font-weight:900;letter-spacing:-1.2px;margin-top:2px}.st h3 b{color:#1B64DA}
+.st p{font-size:21px;color:#333D4B;line-height:1.45;font-weight:500;margin-top:6px}.st p b{font-weight:800;color:#191F28}
+.an{background:#FFF7E6;border:1px solid #F5DDA8;border-radius:22px;padding:14px 22px;font-size:21px;font-weight:700;color:#5C4300;margin-top:14px}.an b{color:#C26A00}
 .ft{position:absolute;left:52px;right:52px;bottom:30px;display:flex;justify-content:space-between;font-size:17px;color:#6B7684;font-weight:600}.ft b{color:#1B64DA;font-size:20px;font-weight:900}
 </style></head><body><div id="root"></div>
 <script>
 var D=window.__D;function h(s){return String(s==null?'':s)}
 var r=document.getElementById('root');
-var head='<div class="pill"><i></i>'+D.date+' 오늘의 핵심 브리핑 · BARUM × Perplexity</div><div class="pg">'+D.page+' / 2</div>';
+var head='<div class="pill"><i></i>'+D.date+' 오늘의 핵심 브리핑 · BARUM × Perplexity</div><div class="pg">'+D.page+' / '+(D.total||2)+'</div>';
 if(D.page==1){r.innerHTML=head+'<h2>'+D.kicker+'</h2><h1>'+D.title+'</h1><div class="sub">'+D.sub+'</div><div class="cards">'+D.items.map(function(x){return '<div class="c"><div class="tag'+(x.old?' old':'')+'"><b>'+x.tag+'</b><small>'+x.en+'</small></div><div class="tx"><h3>'+x.h+(x.old?'<em>'+x.old+'</em>':'')+'</h3><ul>'+x.li.map(function(l){return '<li>'+l+'</li>'}).join('')+'</ul></div></div>'}).join('')+'</div><div class="ft"><span>'+D.src+'</span><b>BARUM — 올바른보험하는 바름지점</b></div>'}
+else if(D.page==3){r.innerHTML=head+'<h2>'+D.kicker+'</h2><h1>'+D.title+'</h1><div class="sub">'+D.sub+'</div><div class="s3 cards">'+D.steps.map(function(x,i){return '<div class="st"><img src="'+(D.img&&D.img[i]||'')+'" alt=""><div class="tx"><div class="no">STEP '+(i+1)+'</div><h3>'+x.h+'</h3><p>'+x.p+'</p></div></div>'}).join('')+'<div class="an">💡 쉽게 말하면 — '+D.analogy+'</div></div><div class="one"><h4>고객에게 <b>이렇게 한 줄</b></h4><div><span>고객</span>'+D.say+'</div></div><div class="ft"><span>'+D.src+'</span><b>BARUM — 올바른보험하는 바름지점</b></div>'}
 else{r.innerHTML=head+'<h2>'+D.kicker+'</h2><h1>'+D.title+'</h1><div class="sub">'+D.sub+'</div><div class="cards">'+D.items.map(function(x,i){return '<div class="c c2"><div class="n">'+(i+1)+'</div><div class="tx"><div class="k">'+x.k+'</div><h3>'+x.h+'</h3><p>'+x.p.join('<br>')+'</p></div></div>'}).join('')+'</div><div class="one"><h4>오늘 바로 써먹을 <b>한 줄</b></h4>'+D.one.map(function(o){return '<div><span'+(o[0]=='설계사'?' class="fc"':'')+'>'+o[0]+'</span>'+o[1]+'</div>'}).join('')+'</div><div class="ft"><span>'+D.src+'</span><b>BARUM — 올바른보험하는 바름지점</b></div>'}
 </script></body></html>
