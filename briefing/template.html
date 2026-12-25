@@ -1,0 +1,34 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1350px;background:#F4F6F9;font-family:'Pretendard','Noto Sans CJK KR','Noto Sans KR',sans-serif;color:#191F28;padding:36px 52px;position:relative;word-break:keep-all}
+.pill{display:inline-flex;align-items:center;gap:10px;background:#E8F1FE;border:1px solid #C9DDFB;color:#1B64DA;font-weight:800;font-size:21px;padding:11px 20px;border-radius:999px}
+.pill i{width:9px;height:9px;border-radius:50%;background:#1B64DA;display:inline-block}
+.pg{position:absolute;top:44px;right:52px;background:#fff;border:1px solid #E5E8EB;color:#1B64DA;font-weight:800;font-size:22px;padding:9px 18px;border-radius:999px}
+h2{font-size:38px;font-weight:800;color:#333D4B;margin-top:20px;letter-spacing:-1px}
+h1{font-size:74px;font-weight:900;letter-spacing:-3px;line-height:1.05;margin-top:4px}
+h1 b{color:#1B64DA}
+.sub{font-size:21px;color:#6B7684;margin-top:12px;font-weight:600}.sub b{color:#1B64DA}
+.cards{margin-top:16px;display:flex;flex-direction:column;gap:10px}
+.c{background:#fff;border:1px solid #E5E8EB;border-radius:24px;padding:12px 20px 12px 18px;display:flex;gap:22px;align-items:center}
+.tag{flex:none;width:130px;height:70px;border-radius:16px;background:#1B64DA;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.tag.old{background:#6B7684}.tag b{font-size:31px;font-weight:900;line-height:1}.tag small{font-size:12px;letter-spacing:2px;font-weight:700;margin-top:5px;opacity:.9}
+.c .tx{min-width:0}.c h3{font-size:28px;font-weight:900;letter-spacing:-1px}.c h3 b{color:#1B64DA}
+.c h3 em{font-style:normal;font-size:15px;color:#6B7684;background:#F2F4F6;border:1px solid #E5E8EB;padding:3px 9px;border-radius:999px;vertical-align:middle;margin-left:8px;font-weight:700}
+.c ul{list-style:none;margin-top:3px}.c li{font-size:18.5px;color:#333D4B;line-height:1.38;font-weight:500}.c li:before{content:'•';color:#1B64DA;margin-right:9px}
+.n{flex:none;width:50px;height:50px;border-radius:50%;background:#1B64DA;color:#fff;font-size:26px;font-weight:900;display:flex;align-items:center;justify-content:center;align-self:flex-start;margin-top:14px}
+.c2{align-items:flex-start}.c2 .k{font-size:15px;color:#1B64DA;font-weight:800}.c2 h3{font-size:29px;margin-top:2px}.c2 p{font-size:18.5px;color:#333D4B;line-height:1.42;font-weight:500}.c2 p b{font-weight:800;color:#191F28}.c2 p i{font-style:normal;color:#C26A00;font-weight:800}
+.one{background:#0F1A2E;border-radius:24px;padding:16px 24px;margin-top:10px;color:#fff}
+.one h4{font-size:23px;font-weight:800;border-left:5px solid #4D8DF7;padding-left:12px}.one h4 b{color:#6FA4FF}
+.one div{display:flex;gap:12px;align-items:center;font-size:19px;font-weight:700;margin-top:8px}
+.one span{flex:none;font-size:14px;font-weight:800;padding:4px 10px;border-radius:999px;background:#223A63;color:#A9C8FF}.one span.fc{background:#4A3A10;color:#FFD66B}
+.one div b{color:#6FA4FF;font-weight:800}
+.ft{position:absolute;left:52px;right:52px;bottom:30px;display:flex;justify-content:space-between;font-size:17px;color:#6B7684;font-weight:600}.ft b{color:#1B64DA;font-size:20px;font-weight:900}
+</style></head><body><div id="root"></div>
+<script>
+var D=window.__D;function h(s){return String(s==null?'':s)}
+var r=document.getElementById('root');
+var head='<div class="pill"><i></i>'+D.date+' 오늘의 핵심 브리핑 · BARUM × Perplexity</div><div class="pg">'+D.page+' / 2</div>';
+if(D.page==1){r.innerHTML=head+'<h2>'+D.kicker+'</h2><h1>'+D.title+'</h1><div class="sub">'+D.sub+'</div><div class="cards">'+D.items.map(function(x){return '<div class="c"><div class="tag'+(x.old?' old':'')+'"><b>'+x.tag+'</b><small>'+x.en+'</small></div><div class="tx"><h3>'+x.h+(x.old?'<em>'+x.old+'</em>':'')+'</h3><ul>'+x.li.map(function(l){return '<li>'+l+'</li>'}).join('')+'</ul></div></div>'}).join('')+'</div><div class="ft"><span>'+D.src+'</span><b>BARUM — 올바른보험하는 바름지점</b></div>'}
+else{r.innerHTML=head+'<h2>'+D.kicker+'</h2><h1>'+D.title+'</h1><div class="sub">'+D.sub+'</div><div class="cards">'+D.items.map(function(x,i){return '<div class="c c2"><div class="n">'+(i+1)+'</div><div class="tx"><div class="k">'+x.k+'</div><h3>'+x.h+'</h3><p>'+x.p.join('<br>')+'</p></div></div>'}).join('')+'</div><div class="one"><h4>오늘 바로 써먹을 <b>한 줄</b></h4>'+D.one.map(function(o){return '<div><span'+(o[0]=='설계사'?' class="fc"':'')+'>'+o[0]+'</span>'+o[1]+'</div>'}).join('')+'</div><div class="ft"><span>'+D.src+'</span><b>BARUM — 올바른보험하는 바름지점</b></div>'}
+</script></body></html>
