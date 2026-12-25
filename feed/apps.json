@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "items": [
+    {
+      "d": "2026-12-26",
+      "app": [
+        "life",
+        "tools",
+        "jaryo",
+        "helper"
+      ],
+      "t": "노후 적정 생활비 부부 월 298만 원",
+      "s": "50세 이상이 꼽은 부부 한 달 적정 298만 1천 원 · 최소 216만 6천 원.",
+      "src": "한국경제 25.12.31 — 국민연금연구원 제10차 국민노후보장패널 부가조사(50세 이상 8,394명)",
+      "url": "https://www.hankyung.com/article/202512315338Y",
+      "f": "fin/2026-12-26-study.md"
+    },
+    {
+      "d": "2026-12-26",
+      "app": [
+        "life",
+        "tools",
+        "helper"
+      ],
+      "t": "혼자 노후 생활비 월 197만 6천 원",
+      "s": "개인 한 달 적정 197만 6천 원 · 최소 139만 2천 원(같은 조사).",
+      "src": "한국경제 25.12.31 — 국민연금연구원 제10차 국민노후보장패널 부가조사(50세 이상 8,394명)",
+      "url": "https://www.hankyung.com/article/202512315338Y",
+      "f": "fin/2026-12-26-study.md"
+    },
+    {
+      "d": "2026-12-26",
+      "app": [
+        "life",
+        "jaryo",
+        "helper"
+      ],
+      "t": "생각하는 노후 시작 나이 68.5세",
+      "s": "50세 이상이 스스로 생각한 노후 시작 나이는 평균 68.5세.",
+      "src": "한국경제 25.12.31 — 국민연금연구원 제10차 국민노후보장패널 부가조사(50세 이상 8,394명)",
+      "url": "https://www.hankyung.com/article/202512315338Y",
+      "f": "fin/2026-12-26-study.md"
+    },
     {
       "d": "2026-12-25",
       "app": [
@@ -343,48 +383,6 @@
       "src": "국민연금공단",
       "url": "https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0056M0.do",
       "f": "fin/2026-12-19-study.md"
-    },
-    {
-      "d": "2026-12-19",
-      "app": [
-        "life",
-        "tools",
-        "jaryo",
-        "helper"
-      ],
-      "t": "조기 수령 1년 6% 감액",
-      "s": "1년 앞당기면 6% 줄고, 5년 앞당기면 70%만 받는다.",
-      "src": "국민연금공단",
-      "url": "https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0056M0.do",
-      "f": "fin/2026-12-19-study.md"
-    },
-    {
-      "d": "2026-12-19",
-      "app": [
-        "life",
-        "tools",
-        "jaryo",
-        "helper"
-      ],
-      "t": "연기 수령 1년 7.2% 증액",
-      "s": "1년 늦추면 7.2% 늘고, 5년 늦추면 136%를 받는다.",
-      "src": "찾기쉬운 생활법령정보",
-      "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/2056/2-1-1-2/parsed/content.view.html",
-      "f": "fin/2026-12-19-study.md"
-    },
-    {
-      "d": "2026-12-18",
-      "app": [
-        "jaryo",
-        "life",
-        "tools",
-        "helper"
-      ],
-      "t": "72의 법칙 · 돈이 2배 되는 햇수",
-      "s": "72를 금리(%)로 나누면 2배 되는 햇수. 금리 3%면 72÷3=약 24년(복리 어림셈).",
-      "src": "한국은행",
-      "url": "https://www.bok.or.kr/portal/bbs/B0000216/view.do?menuNo=200648&nttId=10081791",
-      "f": "fin/2026-12-18-study.md"
     }
   ]
 }
