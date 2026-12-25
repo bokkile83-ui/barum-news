@@ -1,5 +1,15 @@
 {
  "updated": "2026-12-25",
- "videos": [],
+ "videos": [
+  {
+   "id": "e01_cancer_12pages",
+   "title": "암 상담 — 이 12장만 넘기면 돼요",
+   "desc": "1편 · 실제 기사 4장 + 상담자료 12장 · 5분 8초",
+   "file": "e01_cancer_12pages.mp4",
+   "poster": "e01_cancer_12pages.jpg",
+   "dur": 308,
+   "cat": "암"
+  }
+ ],
  "note": "2026-12-25 지점장 지시 「기존 교육영상 다 삭제 · 드림팀이 하루 1편씩 새로」 — 옛 77편은 git 기록에 남아 있음"
 }
