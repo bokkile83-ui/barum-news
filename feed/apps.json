@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "items": [
+    {
+      "d": "2026-12-27",
+      "app": [
+        "life",
+        "jaryo",
+        "helper"
+      ],
+      "t": "퇴직연금 DB형: 받을 돈 정해짐",
+      "s": "DB(확정급여형)는 받을 돈이 정해져 있고 회사가 굴린다.",
+      "src": "고용노동부 — 퇴직연금 제도 안내",
+      "url": "https://www.moel.go.kr/retirementpay.do",
+      "f": "fin/2026-12-27-study.md"
+    },
+    {
+      "d": "2026-12-27",
+      "app": [
+        "life",
+        "tools",
+        "jaryo",
+        "helper"
+      ],
+      "t": "퇴직연금 DC형: 연봉 1/12 적립",
+      "s": "DC(확정기여형)는 회사가 매년 연봉의 1/12을 넣고 내가 굴린다.",
+      "src": "고용노동부 — 퇴직연금 제도 안내",
+      "url": "https://www.moel.go.kr/retirementpay.do",
+      "f": "fin/2026-12-27-study.md"
+    },
+    {
+      "d": "2026-12-27",
+      "app": [
+        "life",
+        "jaryo",
+        "helper"
+      ],
+      "t": "IRP: 55세부터 연금으로",
+      "s": "IRP(개인형퇴직연금)는 퇴직금을 모으는 내 통장, 55세부터 연금으로 받는다.",
+      "src": "고용노동부 — 퇴직연금 제도 안내",
+      "url": "https://www.moel.go.kr/retirementpay.do",
+      "f": "fin/2026-12-27-study.md"
+    },
     {
       "d": "2026-12-26",
       "app": [
@@ -343,46 +383,6 @@
       "src": "국가데이터처 11월 소비자물가 2.7%(SBS Biz 12.02)",
       "url": "https://biz.sbs.co.kr/amp/article/20000350217",
       "f": "fin/2026-12-20-study.md"
-    },
-    {
-      "d": "2026-12-20",
-      "app": [
-        "life",
-        "jaryo",
-        "tools",
-        "helper"
-      ],
-      "t": "물가 2%면 1,000만 원이 10년 뒤 820만 원어치",
-      "s": "물가가 해마다 2% 오르면 1,000만 원은 10년 뒤 약 820만 원어치가 된다. 숫자보다 실질가치를 본다.",
-      "src": "한국은행 — 물가안정목표(소비자물가 2%)",
-      "url": "https://www.bok.or.kr/portal/main/contents.do?menuNo=200291",
-      "f": "fin/2026-12-20-study.md"
-    },
-    {
-      "d": "2026-12-20",
-      "app": [
-        "jaryo",
-        "life",
-        "helper"
-      ],
-      "t": "실질금리 = 이자율 − 물가상승률",
-      "s": "실질금리(진짜 이자)는 이자율에서 물가상승률을 뺀 값. 이자가 물가보다 낮으면 돈의 힘은 줄어든다.",
-      "src": "한국은행 — 물가안정목표(소비자물가 2%)",
-      "url": "https://www.bok.or.kr/portal/main/contents.do?menuNo=200291",
-      "f": "fin/2026-12-20-study.md"
-    },
-    {
-      "d": "2026-12-19",
-      "app": [
-        "life",
-        "jaryo",
-        "helper"
-      ],
-      "t": "국민연금 최대 5년 앞당기거나 늦춘다",
-      "s": "국민연금은 최대 5년 앞당기거나 늦출 수 있다. 1969년생 이후는 65세부터 받는다(제때).",
-      "src": "국민연금공단",
-      "url": "https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0056M0.do",
-      "f": "fin/2026-12-19-study.md"
     }
   ]
 }
