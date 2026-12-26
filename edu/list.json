@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "videos": [
   {
    "id": "e01_cancer_12pages",
@@ -9,6 +9,15 @@
    "poster": "e01_cancer_12pages.jpg",
    "dur": 308,
    "cat": "암"
+  },
+  {
+   "id": "e02_brainheart_11pages",
+   "title": "뇌·심장 상담 — 이 11장만 넘기면 돼요",
+   "desc": "2편 · 상담자료 뇌심 11장 · 5분 6초",
+   "file": "e02_brainheart_11pages.mp4",
+   "poster": "e02_brainheart_11pages.jpg",
+   "dur": 306,
+   "cat": "뇌·심장"
   }
  ],
  "note": "2026-12-25 지점장 지시 「기존 교육영상 다 삭제 · 드림팀이 하루 1편씩 새로」 — 옛 77편은 git 기록에 남아 있음"
