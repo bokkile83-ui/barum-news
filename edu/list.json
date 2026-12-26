@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "videos": [
   {
    "id": "e01_cancer_12pages",
@@ -18,6 +18,15 @@
    "poster": "e02_brainheart_11pages.jpg",
    "dur": 306,
    "cat": "뇌·심장"
+  },
+  {
+   "id": "e03_surgery_7pages",
+   "title": "수술 상담 — 이 7장만 넘기면 돼요",
+   "desc": "3편 · 상담자료 수술 7장 · 4분 12초",
+   "file": "e03_surgery_7pages.mp4",
+   "poster": "e03_surgery_7pages.jpg",
+   "dur": 252,
+   "cat": "수술"
   }
  ],
  "note": "2026-12-25 지점장 지시 「기존 교육영상 다 삭제 · 드림팀이 하루 1편씩 새로」 — 옛 77편은 git 기록에 남아 있음"
