@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-29",
  "videos": [
   {
    "id": "e01_cancer_12pages",
@@ -27,6 +27,15 @@
    "poster": "e03_surgery_7pages.jpg",
    "dur": 252,
    "cat": "수술"
+  },
+  {
+   "id": "e04_pension_irp",
+   "title": "연금저축·IRP 세액공제 — 12월 31일 전에 올해 한도 확인",
+   "desc": "4편 · 연금저축·IRP 세액공제 · 30초",
+   "file": "e04_pension_irp.mp4",
+   "poster": "e04_pension_irp.jpg",
+   "dur": 30,
+   "cat": "연금저축"
   }
  ],
  "note": "2026-12-25 지점장 지시 「기존 교육영상 다 삭제 · 드림팀이 하루 1편씩 새로」 — 옛 77편은 git 기록에 남아 있음"
