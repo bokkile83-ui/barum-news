@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "videos": [
   {
    "id": "e01_cancer_12pages",
@@ -108,6 +108,60 @@
    "poster": "e12_standard_33155.jpg",
    "dur": 56,
    "cat": "알릴의무"
+  },
+  {
+   "id": "e13_unclaimed_silson",
+   "title": "잠자는 내 보험금, 미청구 실손 1조 — 3년 지나면 못 받습니다",
+   "desc": "13편 · 미청구 실손보험금 · 55초",
+   "file": "e13_unclaimed_silson.mp4",
+   "poster": "e13_unclaimed_silson.jpg",
+   "dur": 55,
+   "cat": "실손·청구"
+  },
+  {
+   "id": "e14_verbal_disclosure",
+   "title": "설계사에게 말로만 한 병력, 고지 인정 안 됩니다 — 구두 고지는 고지가 아닙니다",
+   "desc": "14편 · 계약 전 알릴의무 · 구두 고지 · 49초",
+   "file": "e14_verbal_disclosure.mp4",
+   "poster": "e14_verbal_disclosure.jpg",
+   "dur": 49,
+   "cat": "알릴의무"
+  },
+  {
+   "id": "e15_gastroscopy_biopsy",
+   "title": "위내시경 혹 뗐는데, 왜 수술비가 안 나오죠? — 조직검사(생검) vs 용종절제",
+   "desc": "15편 · 내시경 수술비 · 조직검사 vs 용종절제 · 55초",
+   "file": "e15_gastroscopy_biopsy.mp4",
+   "poster": "e15_gastroscopy_biopsy.jpg",
+   "dur": 55,
+   "cat": "수술"
+  },
+  {
+   "id": "e16_death_annuity_trap",
+   "title": "사망보험금 연금화, 그대로 믿으면 안 되는 이유 — 사망보장은 줄고, 재원은 해약환급금",
+   "desc": "16편 · 사망보험금 유동화 · 해약환급금 · 56초",
+   "file": "e16_death_annuity_trap.mp4",
+   "poster": "e16_death_annuity_trap.jpg",
+   "dur": 56,
+   "cat": "사망보험금"
+  },
+  {
+   "id": "e17_manual_therapy_pay",
+   "title": "도수치료 관리급여·실손 변화, 핵심만 정리 — 1회 4만 3,850원, 주 2회·연 15회",
+   "desc": "17편 · 도수치료 관리급여 · 실손 · 58초",
+   "file": "e17_manual_therapy_pay.mp4",
+   "poster": "e17_manual_therapy_pay.jpg",
+   "dur": 58,
+   "cat": "도수치료"
+  },
+  {
+   "id": "e18_heavy_ion_therapy",
+   "title": "중입자치료비, 암보험에서 꼭 확인할 한 줄 — 항암중입자방사선치료 특약",
+   "desc": "18편 · 중입자치료비 · 암보험 특약 · 55초",
+   "file": "e18_heavy_ion_therapy.mp4",
+   "poster": "e18_heavy_ion_therapy.jpg",
+   "dur": 55,
+   "cat": "암"
   }
  ],
  "note": "2026-12-25 지점장 지시 「기존 교육영상 다 삭제 · 드림팀이 하루 1편씩 새로」 — 옛 77편은 git 기록에 남아 있음"
