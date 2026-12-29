@@ -162,6 +162,87 @@
    "poster": "e18_heavy_ion_therapy.jpg",
    "dur": 55,
    "cat": "암"
+  },
+  {
+   "id": "e19_stroke_infarction",
+   "title": "뇌졸중의 80%는 뇌경색입니다 — 뇌출혈 특약만 있으면 보장이 안 됩니다",
+   "desc": "19편 · 뇌졸중 80% 뇌경색 · 뇌출혈 특약 · 58초",
+   "file": "e19_stroke_infarction.mp4",
+   "poster": "e19_stroke_infarction.jpg",
+   "dur": 58,
+   "cat": "뇌·심장"
+  },
+  {
+   "id": "e20_medical_support",
+   "title": "몰라서 못 받는 나라 의료비 지원 — 산정특례 vs 본인부담상한제",
+   "desc": "20편 · 산정특례 vs 본인부담상한제 · 58초",
+   "file": "e20_medical_support.mp4",
+   "poster": "e20_medical_support.jpg",
+   "dur": 58,
+   "cat": "의료비 지원"
+  },
+  {
+   "id": "e21_cancer_cd_code",
+   "title": "같은 암인데 왜 보험금이 10분의 1이죠? — C코드 vs D코드",
+   "desc": "21편 · C코드 vs D코드 · 암 진단비 · 59초",
+   "file": "e21_cancer_cd_code.mp4",
+   "poster": "e21_cancer_cd_code.jpg",
+   "dur": 59,
+   "cat": "암"
+  },
+  {
+   "id": "e22_caregiver_zero",
+   "title": "간병보험, 간병인 썼는데 왜 0원 나오죠? — 등록업체·유상 간병·영수증 조건",
+   "desc": "22편 · 간병보험 0원 조건 · 57초",
+   "file": "e22_caregiver_zero.mp4",
+   "poster": "e22_caregiver_zero.jpg",
+   "dur": 57,
+   "cat": "간병"
+  },
+  {
+   "id": "e23_fetal_22weeks",
+   "title": "태아보험, 왜 임신 22주 전에 준비하라고 할까요? — 손보 직후~22주·생보 16~22주",
+   "desc": "23편 · 태아보험 22주 · 55초",
+   "file": "e23_fetal_22weeks.mp4",
+   "poster": "e23_fetal_22weeks.jpg",
+   "dur": 55,
+   "cat": "태아보험"
+  },
+  {
+   "id": "e24_driver_lawyer",
+   "title": "운전자보험 변호사 선임비용, 경찰조사도 되나요? — 불송치·약식기소·현물급부",
+   "desc": "24편 · 운전자보험 변호사선임비용 · 57초",
+   "file": "e24_driver_lawyer.mp4",
+   "poster": "e24_driver_lawyer.jpg",
+   "dur": 57,
+   "cat": "운전자보험"
+  },
+  {
+   "id": "e25_cart_therapy",
+   "title": "CAR-T 세포치료, 급여돼도 암보험에서 뭘 봐야 할까요? — 적응증·비급여 3억·카티 항암약물치료비",
+   "desc": "25편 · CAR-T 세포치료 · 55초",
+   "file": "e25_cart_therapy.mp4",
+   "poster": "e25_cart_therapy.jpg",
+   "dur": 55,
+   "cat": "암"
+  },
+  {
+   "id": "e26_silson24_small",
+   "title": "소액 병원비도 실손24로 청구하세요 — 공제금액 기준 정리",
+   "desc": "26편 · 실손24 소액 청구 · 57초",
+   "file": "e26_silson24_small.mp4",
+   "poster": "e26_silson24_small.jpg",
+   "dur": 57,
+   "cat": "실손·청구"
+  },
+  {
+   "id": "e27_old_silson_switch",
+   "title": "1·2세대 오래된 실손, 4·5세대로 갈아타야 할까요? — 3년 50% 할인과 보장 변화",
+   "desc": "27편 · 1·2세대 실손 전환 · 55초",
+   "file": "e27_old_silson_switch.mp4",
+   "poster": "e27_old_silson_switch.jpg",
+   "dur": 55,
+   "cat": "실손·청구"
   }
  ],
  "note": "2026-12-25 지점장 지시 「기존 교육영상 다 삭제 · 드림팀이 하루 1편씩 새로」 — 옛 77편은 git 기록에 남아 있음"
