@@ -54,6 +54,60 @@
    "poster": "e06_315_3n5.jpg",
    "dur": 82,
    "cat": "간편고지"
+  },
+  {
+   "id": "e07_dup_coverage",
+   "title": "보험 중복 보장 기준이 달라집니다 — 2027년 1월·4월 핵심",
+   "desc": "7편 · 보험 중복 보장·보장한도 기준 · 44초",
+   "file": "e07_dup_coverage.mp4",
+   "poster": "e07_dup_coverage.jpg",
+   "dur": 44,
+   "cat": "중복보장"
+  },
+  {
+   "id": "e08_colon_polyp",
+   "title": "같은 대장용종인데 보험금이 달라지는 이유 — K63.5·D12.5·D01.0",
+   "desc": "8편 · 대장용종 질병코드 · 44초",
+   "file": "e08_colon_polyp.mp4",
+   "poster": "e08_colon_polyp.jpg",
+   "dur": 44,
+   "cat": "대장용종"
+  },
+  {
+   "id": "e09_traffic_settlement",
+   "title": "교통사고 합의금, 무엇이 달라졌을까요 — 향후치료비·8주 절차",
+   "desc": "9편 · 교통사고 합의금 · 43초",
+   "file": "e09_traffic_settlement.mp4",
+   "poster": "e09_traffic_settlement.jpg",
+   "dur": 43,
+   "cat": "교통사고"
+  },
+  {
+   "id": "e10_retention_value",
+   "title": "유지하지 못할 계약은 당신의 실적이 아닙니다 — 2027 4년·2029 7년 분급",
+   "desc": "10편 · 유지·수수료 분급 · 42초",
+   "file": "e10_retention_value.mp4",
+   "poster": "e10_retention_value.jpg",
+   "dur": 42,
+   "cat": "유지·분급"
+  },
+  {
+   "id": "e11_general_quiz",
+   "title": "약 처방만 받아도 고지 대상? — 일반고지 실전 퀴즈 3·3·1·5·5",
+   "desc": "11편 · 일반고지 실전 퀴즈 · 48초",
+   "file": "e11_general_quiz.mp4",
+   "poster": "e11_general_quiz.jpg",
+   "dur": 48,
+   "cat": "일반고지"
+  },
+  {
+   "id": "e12_standard_33155",
+   "title": "표준 알릴의무 3·3·1·5·5 완전 정리 — 청약서 다섯 질문",
+   "desc": "12편 · 표준 알릴의무 3·3·1·5·5 · 56초",
+   "file": "e12_standard_33155.mp4",
+   "poster": "e12_standard_33155.jpg",
+   "dur": 56,
+   "cat": "알릴의무"
   }
  ],
  "note": "2026-12-25 지점장 지시 「기존 교육영상 다 삭제 · 드림팀이 하루 1편씩 새로」 — 옛 77편은 git 기록에 남아 있음"
