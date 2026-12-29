@@ -6,7 +6,8 @@
       "channel_id": "UC6wE7rHspfyVlE5CvXzsgvw",
       "uploads": "UU6wE7rHspfyVlE5CvXzsgvw",
       "added": "2026-12-29",
-      "note": "정닥터 대신(지점장 승인). 손해사정사가 보험금 청구·지급 기준을 설명"
+      "note": "정닥터 대신(지점장 승인). 손해사정사가 보험금 청구·지급 기준을 설명",
+      "display": "보험보상 TV 손해사정사"
     },
     {
       "handle": "@bohum_exit",
@@ -212,9 +213,14 @@
       "id": "XXwxAXDDC2Q",
       "channel": "보험팩폭",
       "d": "2026-12-29"
+    },
+    {
+      "id": "BXe1HEfKTQk",
+      "channel": "김도형의 보험보상 TV 손해사정사",
+      "d": "2026-12-30"
     }
   ],
-  "last_channel": "보험팩폭",
+  "last_channel": "김도형의 보험보상 TV 손해사정사",
   "skipped": [
     {
       "d": "2026-11-21",
