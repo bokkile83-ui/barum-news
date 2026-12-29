@@ -243,6 +243,60 @@
    "poster": "e27_old_silson_switch.jpg",
    "dur": 55,
    "cat": "실손·청구"
+  },
+  {
+   "id": "e28_angina_mi",
+   "title": "협심증 vs 심근경색 — 심장 특약 이름이 왜 중요할까요?",
+   "desc": "28편 · 협심증 vs 심근경색 · 55초",
+   "file": "e28_angina_mi.mp4",
+   "poster": "e28_angina_mi.jpg",
+   "dur": 55,
+   "cat": "뇌·심장"
+  },
+  {
+   "id": "e29_thyroid_cancer",
+   "title": "갑상선암, 무조건 유사암일까요? — 10~20% vs 일반암 예외",
+   "desc": "29편 · 갑상선암 유사암 예외 · 54초",
+   "file": "e29_thyroid_cancer.mp4",
+   "poster": "e29_thyroid_cancer.jpg",
+   "dur": 54,
+   "cat": "암"
+  },
+  {
+   "id": "e30_short_whole_life",
+   "title": "단기납 종신보험 120% 환급, 예금처럼 믿으면 안 되는 이유",
+   "desc": "30편 · 단기납 종신 120% 환급 · 57초",
+   "file": "e30_short_whole_life.mp4",
+   "poster": "e30_short_whole_life.jpg",
+   "dur": 57,
+   "cat": "종신·환급률"
+  },
+  {
+   "id": "e31_cancer_living",
+   "title": "암 생활비 특약, 진단비와 뭐가 다를까요? — 매월 지급 vs 일시금",
+   "desc": "31편 · 암 생활비 특약 · 52초",
+   "file": "e31_cancer_living.mp4",
+   "poster": "e31_cancer_living.jpg",
+   "dur": 52,
+   "cat": "암"
+  },
+  {
+   "id": "e32_silson_5th",
+   "title": "5세대 실손 핵심 정리 — 중증은 두텁게, 비중증은 50%·1천만",
+   "desc": "32편 · 5세대 실손 핵심 · 57초",
+   "file": "e32_silson_5th.mp4",
+   "poster": "e32_silson_5th.jpg",
+   "dur": 57,
+   "cat": "실손·청구"
+  },
+  {
+   "id": "e33_first_car_career",
+   "title": "첫 자동차보험료 아끼는 경력 인정 — 군 운전·가족 보험·회사차",
+   "desc": "33편 · 첫 차 경력인정 · 57초",
+   "file": "e33_first_car_career.mp4",
+   "poster": "e33_first_car_career.jpg",
+   "dur": 57,
+   "cat": "자동차보험"
   }
  ],
  "note": "2026-12-25 지점장 지시 「기존 교육영상 다 삭제 · 드림팀이 하루 1편씩 새로」 — 옛 77편은 git 기록에 남아 있음"
