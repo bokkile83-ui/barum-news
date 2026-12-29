@@ -36,6 +36,15 @@
    "poster": "e04_pension_irp.jpg",
    "dur": 30,
    "cat": "연금저축"
+  },
+  {
+   "id": "e05_disability_terms",
+   "title": "후유장해 약관과 장해분류표 — 가입 시기부터 확인하세요",
+   "desc": "5편 · 후유장해 약관 · 장해분류표 · 32초",
+   "file": "e05_disability_terms.mp4",
+   "poster": "e05_disability_terms.jpg",
+   "dur": 32,
+   "cat": "후유장해"
   }
  ],
  "note": "2026-12-25 지점장 지시 「기존 교육영상 다 삭제 · 드림팀이 하루 1편씩 새로」 — 옛 77편은 git 기록에 남아 있음"
