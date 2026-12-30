@@ -324,6 +324,15 @@
    "poster": "e36_pancreatic_drug.jpg",
    "dur": 61,
    "cat": "암·항암치료비"
+  },
+  {
+   "id": "e37_dental_guide",
+   "title": "치아보험 임플란트 100만 원 — 받는 금액 · 개수 한도 · 기다리는 기간",
+   "desc": "37편 · 치아보험 · 61초",
+   "file": "e37_dental_guide.mp4",
+   "poster": "e37_dental_guide.jpg",
+   "dur": 61,
+   "cat": "치아·치과보험"
   }
  ],
  "note": "2026-12-25 지점장 지시 「기존 교육영상 다 삭제 · 드림팀이 하루 1편씩 새로」 — 옛 77편은 git 기록에 남아 있음"
