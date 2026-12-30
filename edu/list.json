@@ -342,6 +342,69 @@
    "poster": "e38_cancer_site_cost.jpg",
    "dur": 63,
    "cat": "암·진료비"
+  },
+  {
+   "id": "e39_prostate_cancer",
+   "title": "남성 암 1위 전립선암 — 로봇수술 1,100만 원, 비급여 실손 확인",
+   "desc": "39편 · 전립선암과 로봇수술 · 69초",
+   "file": "e39_prostate_cancer.mp4",
+   "poster": "e39_prostate_cancer.jpg",
+   "dur": 69,
+   "cat": "암·로봇수술"
+  },
+  {
+   "id": "e40_breast_cancer",
+   "title": "여성 암 1위 유방암 — 평균 치료비 1,767만 원, 재건술까지 확인",
+   "desc": "40편 · 유방암 치료와 보장 · 67초",
+   "file": "e40_breast_cancer.mp4",
+   "poster": "e40_breast_cancer.jpg",
+   "dur": 67,
+   "cat": "암·치료비"
+  },
+  {
+   "id": "e41_insurance_terms_8",
+   "title": "면책 90일·감액 50% — 보험 초보가 먼저 외울 용어 8가지",
+   "desc": "41편 · 보험 용어 8가지 · 66초",
+   "file": "e41_insurance_terms_8.mp4",
+   "poster": "e41_insurance_terms_8.jpg",
+   "dur": 66,
+   "cat": "보험 기초·용어"
+  },
+  {
+   "id": "e42_cancer_clause_2",
+   "title": "암치료비 특약, 약관 두 문장 — 정의와 지급사유 먼저 확인",
+   "desc": "42편 · 암치료비 약관 두 문장 · 63초",
+   "file": "e42_cancer_clause_2.mp4",
+   "poster": "e42_cancer_clause_2.jpg",
+   "dur": 63,
+   "cat": "암·약관"
+  },
+  {
+   "id": "e43_health_limit_2027",
+   "title": "건강보험 한도 2027 — 기존 계약은 그대로, 신규 가입만 달라집니다",
+   "desc": "43편 · 건강보험 보장한도 2027 · 67초",
+   "file": "e43_health_limit_2027.mp4",
+   "poster": "e43_health_limit_2027.jpg",
+   "dur": 67,
+   "cat": "제도·보장한도"
+  },
+  {
+   "id": "e44_terms_190",
+   "title": "약관 1,611쪽 → 190쪽 — 고객이 꼭 볼 3곳",
+   "desc": "44편 · 보험약관 1,611쪽 → 190쪽 · 69초",
+   "file": "e44_terms_190.mp4",
+   "poster": "e44_terms_190.jpg",
+   "dur": 69,
+   "cat": "약관·제도"
+  },
+  {
+   "id": "e45_sns_ad",
+   "title": "보험 SNS 광고, 'DM 주세요'도 광고입니다 — 심의·동의·조건 3가지",
+   "desc": "45편 · 보험 SNS 광고 3가지 · 67초",
+   "file": "e45_sns_ad.mp4",
+   "poster": "e45_sns_ad.jpg",
+   "dur": 67,
+   "cat": "광고·소비자보호"
   }
  ],
  "note": "2026-12-25 지점장 지시 「기존 교육영상 다 삭제 · 드림팀이 하루 1편씩 새로」 — 옛 77편은 git 기록에 남아 있음"
