@@ -297,6 +297,33 @@
    "poster": "e33_first_car_career.jpg",
    "dur": 57,
    "cat": "자동차보험"
+  },
+  {
+   "id": "e34_caregiver_cost",
+   "title": "간병비 한 달 450만 원, 실손은 0원 — 간병보험 한도·조건 3가지",
+   "desc": "34편 · 간병비와 간병보험 · 59초",
+   "file": "e34_caregiver_cost.mp4",
+   "poster": "e34_caregiver_cost.jpg",
+   "dur": 59,
+   "cat": "간병비·간병보험"
+  },
+  {
+   "id": "e35_dementia_drug",
+   "title": "치매 신약 연 4천만 원 — 중증 진단비로는 안 됩니다, 치료비 특약 확인",
+   "desc": "35편 · 치매 신약과 치매보험 · 60초",
+   "file": "e35_dementia_drug.mp4",
+   "poster": "e35_dementia_drug.jpg",
+   "dur": 60,
+   "cat": "치매·치료비"
+  },
+  {
+   "id": "e36_pancreatic_drug",
+   "title": "췌장암 신약 월 5,500만 원 — 국내 미허가·비급여, 항암치료비 특약 확인",
+   "desc": "36편 · 췌장암 신약과 항암치료비 · 61초",
+   "file": "e36_pancreatic_drug.mp4",
+   "poster": "e36_pancreatic_drug.jpg",
+   "dur": 61,
+   "cat": "암·항암치료비"
   }
  ],
  "note": "2026-12-25 지점장 지시 「기존 교육영상 다 삭제 · 드림팀이 하루 1편씩 새로」 — 옛 77편은 git 기록에 남아 있음"
