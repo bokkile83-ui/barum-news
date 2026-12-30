@@ -333,6 +333,15 @@
    "poster": "e37_dental_guide.jpg",
    "dur": 61,
    "cat": "치아·치과보험"
+  },
+  {
+   "id": "e38_cancer_site_cost",
+   "title": "췌장암 1,819만, 갑상선암 491만 — 같은 암인데 입원 진료비 3.7배",
+   "desc": "38편 · 암 부위별 진료비 · 63초",
+   "file": "e38_cancer_site_cost.mp4",
+   "poster": "e38_cancer_site_cost.jpg",
+   "dur": 63,
+   "cat": "암·진료비"
   }
  ],
  "note": "2026-12-25 지점장 지시 「기존 교육영상 다 삭제 · 드림팀이 하루 1편씩 새로」 — 옛 77편은 git 기록에 남아 있음"
