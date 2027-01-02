@@ -2,33 +2,6 @@
  "updated": "2026-12-30",
  "videos": [
   {
-   "id": "e01_cancer_12pages",
-   "title": "암 상담 — 이 12장만 넘기면 돼요",
-   "desc": "1편 · 실제 기사 4장 + 상담자료 12장 · 5분 8초",
-   "file": "e01_cancer_12pages.mp4",
-   "poster": "e01_cancer_12pages.jpg",
-   "dur": 308,
-   "cat": "암"
-  },
-  {
-   "id": "e02_brainheart_11pages",
-   "title": "뇌·심장 상담 — 이 11장만 넘기면 돼요",
-   "desc": "2편 · 상담자료 뇌심 11장 · 5분 6초",
-   "file": "e02_brainheart_11pages.mp4",
-   "poster": "e02_brainheart_11pages.jpg",
-   "dur": 306,
-   "cat": "뇌·심장"
-  },
-  {
-   "id": "e03_surgery_7pages",
-   "title": "수술 상담 — 이 7장만 넘기면 돼요",
-   "desc": "3편 · 상담자료 수술 7장 · 4분 12초",
-   "file": "e03_surgery_7pages.mp4",
-   "poster": "e03_surgery_7pages.jpg",
-   "dur": 252,
-   "cat": "수술"
-  },
-  {
    "id": "e04_pension_irp",
    "title": "연금저축·IRP 세액공제 — 12월 31일 전에 올해 한도 확인",
    "desc": "4편 · 연금저축·IRP 세액공제 · 30초",
